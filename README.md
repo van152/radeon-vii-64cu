@@ -1,6 +1,6 @@
 # Radeon VII · 60 → 64 compute units
 
-[简体中文](README.zh-CN.md) · [Lab notes](LAB.md) · [Register trace](evidence/rebind-64cu.log) · [Wave counts](evidence/audit64.txt)
+[简体中文](README.zh-CN.md) · [Lab notes](LAB.md) · [Register trace](evidence/rebind-64cu.log) · [Wave counts](evidence/audit64.txt) · [MITNC-1.0 (MIT + No Claude)](LICENSE)
 
 On one retail **Radeon VII (Vega 20, gfx906)**, all four previously masked CUs ran compute work under the stock Linux `amdgpu` driver. Each of **288 dispatches** reached **all 256 SIMDs**. The four added CUs executed **73,636 wave64s** in total.
 

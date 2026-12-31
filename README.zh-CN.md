@@ -1,6 +1,6 @@
 # Radeon VII（雷七）开核实测：60 → 64 CU
 
-[English](README.md) · [实验方法与风险](LAB.md) · [寄存器读回](evidence/rebind-64cu.log) · [波前统计](evidence/audit64.txt)
+[English](README.md) · [实验方法与风险](LAB.md) · [寄存器读回](evidence/rebind-64cu.log) · [波前统计](evidence/audit64.txt) · [MITNC-1.0（MIT + No Claude）](LICENSE)
 
 一张零售版 **Radeon VII（Vega 20，gfx906）** 在 Linux 原生 `amdgpu` 驱动下，从 3,840 SP 恢复到 4,096 SP。**288 次派发，每次都覆盖 256 个 SIMD**。原本被屏蔽的四个 CU15 合计执行了 **73,636 个 wave64**。
 
