@@ -1,0 +1,13 @@
+# Local runtime dependencies, generated artifacts and live captures
+/portable/
+/results/
+*.o
+*.hsaco
+__pycache__/
+*.py[cod]
+/r7-census/drm
+/r7-census/*_census
+.venv/
+.env
+.DS_Store
+Thumbs.db

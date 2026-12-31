@@ -1,0 +1,103 @@
+old KFD: [240] temps: [53000, 52000, 53000] GFX: ue: 0
+ce: 0
+bound BIOS_SCRATCH_7=00000200
+start=68553.461245, mask=0x0->0xf
+unbound: True enable: 0 D-state: D0 KFD: []
+PCI command=0x0003, D-state=D0, KFD removed
+unbound BIOS_SCRATCH_7=00000200, GRBM_GFX_INDEX=00000000
+binding 0000:2f:00.0
+bound: True KFD: [240]
+[68553.483766] amdgpu 0000:2f:00.0: initializing kernel modesetting (VEGA20 0x1002:0x66AF 0x1002:0x081E 0xC1).
+[68553.483792] amdgpu 0000:2f:00.0: register mmio size: 524288
+[68557.586190] amdgpu 0000:2f:00.0: detected ip block number 0 <common_v2_0_0> (soc15_common)
+[68557.586198] amdgpu 0000:2f:00.0: detected ip block number 1 <gmc_v9_0_0> (gmc_v9_0)
+[68557.586202] amdgpu 0000:2f:00.0: detected ip block number 2 <ih_v4_2_0> (vega20_ih)
+[68557.586205] amdgpu 0000:2f:00.0: detected ip block number 3 <psp_v11_0_0> (psp)
+[68557.586209] amdgpu 0000:2f:00.0: detected ip block number 4 <smu_v1_0_0> (powerplay)
+[68557.586212] amdgpu 0000:2f:00.0: detected ip block number 5 <dce_v1_0_0> (dm)
+[68557.586216] amdgpu 0000:2f:00.0: detected ip block number 6 <gfx_v9_0_0> (gfx_v9_0)
+[68557.586219] amdgpu 0000:2f:00.0: detected ip block number 7 <sdma_v4_0_0> (sdma_v4_0)
+[68557.586234] amdgpu 0000:2f:00.0: detected ip block number 8 <uvd_v7_0_0> (uvd_v7_0)
+[68557.586238] amdgpu 0000:2f:00.0: detected ip block number 9 <vce_v4_0_0> (vce_v4_0)
+[68557.586279] amdgpu 0000:2f:00.0: Fetched VBIOS from VFCT
+[68557.586286] amdgpu 0000:2f:00.0: [drm] ATOM BIOS: 113-D3600200-106, build: 446458  , ver: 016.004.000.038.011717, 2019/02/11
+[68557.597375] amdgpu 0000:2f:00.0: [drm] UVD(0) is enabled in VM mode
+[68557.597381] amdgpu 0000:2f:00.0: [drm] UVD(1) is enabled in VM mode
+[68557.597384] amdgpu 0000:2f:00.0: [drm] UVD(0) ENC is enabled in VM mode
+[68557.597386] amdgpu 0000:2f:00.0: [drm] UVD(1) ENC is enabled in VM mode
+[68557.599738] amdgpu 0000:2f:00.0: Found VCE firmware Version: 57.6 Binary ID: 4
+[68557.599754] amdgpu 0000:2f:00.0: [drm] VCE enabled in VM mode
+[68557.599781] amdgpu 0000:2f:00.0: Trusted Memory Zone (TMZ) feature not supported
+[68557.599819] amdgpu 0000:2f:00.0: MEM ECC is not presented.
+[68557.599822] amdgpu 0000:2f:00.0: SRAM ECC is not presented.
+[68557.599846] amdgpu 0000:2f:00.0: RAS INFO: ras initialized successfully, hardware ability[4] ras_mask[4]
+[68557.599872] amdgpu 0000:2f:00.0: vm size is 262144 GB, 4 levels, block size is 9-bit, fragment size is 9-bit
+[68557.599900] amdgpu 0000:2f:00.0: [drm] Detected VRAM RAM=16368M, BAR=16384M
+[68557.599903] amdgpu 0000:2f:00.0: [drm] RAM width 4096bits HBM
+[68557.600034] amdgpu 0000:2f:00.0:  16368M of VRAM memory ready
+[68557.600038] amdgpu 0000:2f:00.0:  32103M of GTT memory ready.
+[68557.600070] amdgpu 0000:2f:00.0: [drm] GART: num cpu pages 131072, num gpu pages 131072
+[68557.600171] amdgpu 0000:2f:00.0: memory partition mode query is not supported
+[68557.600333] amdgpu 0000:2f:00.0: [drm] PCIE GART of 512M enabled.
+[68557.600838] amdgpu: hwmgr_sw_init smu backed is vega20_smu
+[68557.608018] amdgpu 0000:2f:00.0: [drm] Found UVD firmware ENC: 1.2 DEC: .43 Family ID: 19
+[68557.608072] amdgpu 0000:2f:00.0: [drm] PSP loading UVD firmware
+[68557.608639] amdgpu 0000:2f:00.0: [drm] PSP loading VCE firmware
+[68557.753683] amdgpu 0000:2f:00.0: memory partition mode query is not supported
+[68557.760678] amdgpu 0000:2f:00.0: RAP: optional rap ta ucode is not available
+[68557.764938] amdgpu 0000:2f:00.0: [drm] Display Core v3.2.392 initialized on DCE 12.1
+[68557.765351] snd_hda_intel 0000:2f:00.1: bound 0000:2f:00.0 (ops amdgpu_dm_audio_component_bind_ops [amdgpu])
+[68557.768234] amdgpu 0000:2f:00.0: kiq ring mec 2 pipe 1 q 0
+[68557.810887] amdgpu 0000:2f:00.0: [drm] UVD and UVD ENC initialized successfully.
+[68558.011375] amdgpu 0000:2f:00.0: [drm] VCE initialized successfully.
+[68558.012379] amdgpu 0000:2f:00.0: [drm] TX was terminated, IC_TX_ABRT_SOURCE val is:1000001
+[68558.012383] [drm:smu_v11_0_i2c_transmit [amdgpu]] *ERROR* Received I2C_NAK_7B_ADDR_NOACK !!!
+[68558.012667] [drm:smu_v11_0_i2c_xfer [amdgpu]] *ERROR* WriteI2CData() - I2C error occurred :1
+[68558.012945] amdgpu 0000:2f:00.0: Failed to read EEPROM table header, res:-5
+[68558.013772] kfd kfd: Allocated 3969056 bytes on gart
+[68558.013792] kfd kfd: Total number of KFD nodes to be created: 1
+[68558.013902] amdgpu: Virtual CRAT table created for GPU
+[68558.014957] amdgpu: Topology: Add GPU node [0x1002:0x66af]
+[68558.014961] kfd kfd: added device 1002:66af
+[68558.014979] amdgpu 0000:2f:00.0: SE 4, SH per SE 1, CU per SH 16, active_cu_number 60
+[68558.014984] amdgpu 0000:2f:00.0: ring gfx uses VM inv eng 0 on hub 0
+[68558.014987] amdgpu 0000:2f:00.0: ring comp_1.0.0 uses VM inv eng 1 on hub 0
+[68558.014990] amdgpu 0000:2f:00.0: ring comp_1.1.0 uses VM inv eng 4 on hub 0
+[68558.014993] amdgpu 0000:2f:00.0: ring comp_1.2.0 uses VM inv eng 5 on hub 0
+[68558.014995] amdgpu 0000:2f:00.0: ring comp_1.3.0 uses VM inv eng 6 on hub 0
+[68558.014998] amdgpu 0000:2f:00.0: ring comp_1.0.1 uses VM inv eng 7 on hub 0
+[68558.015000] amdgpu 0000:2f:00.0: ring comp_1.1.1 uses VM inv eng 8 on hub 0
+[68558.015003] amdgpu 0000:2f:00.0: ring comp_1.2.1 uses VM inv eng 9 on hub 0
+[68558.015005] amdgpu 0000:2f:00.0: ring comp_1.3.1 uses VM inv eng 10 on hub 0
+[68558.015008] amdgpu 0000:2f:00.0: ring kiq_0.2.1.0 uses VM inv eng 11 on hub 0
+[68558.015010] amdgpu 0000:2f:00.0: ring sdma0 uses VM inv eng 0 on hub 8
+[68558.015013] amdgpu 0000:2f:00.0: ring sdma0 shares VM invalidation engine 0 with ring page0 on hub 8
+[68558.015016] amdgpu 0000:2f:00.0: ring page0 uses VM inv eng 1 on hub 8
+[68558.015018] amdgpu 0000:2f:00.0: ring sdma1 uses VM inv eng 4 on hub 8
+[68558.015021] amdgpu 0000:2f:00.0: ring sdma1 shares VM invalidation engine 4 with ring page1 on hub 8
+[68558.015023] amdgpu 0000:2f:00.0: ring page1 uses VM inv eng 5 on hub 8
+[68558.015026] amdgpu 0000:2f:00.0: ring uvd_0 uses VM inv eng 6 on hub 8
+[68558.015028] amdgpu 0000:2f:00.0: ring uvd_enc_0.0 uses VM inv eng 7 on hub 8
+[68558.015031] amdgpu 0000:2f:00.0: ring uvd_enc_0.1 uses VM inv eng 8 on hub 8
+[68558.015033] amdgpu 0000:2f:00.0: ring uvd_1 uses VM inv eng 9 on hub 8
+[68558.015036] amdgpu 0000:2f:00.0: ring uvd_enc_1.0 uses VM inv eng 10 on hub 8
+[68558.015038] amdgpu 0000:2f:00.0: ring uvd_enc_1.1 uses VM inv eng 11 on hub 8
+[68558.015041] amdgpu 0000:2f:00.0: ring vce0 uses VM inv eng 12 on hub 8
+[68558.015043] amdgpu 0000:2f:00.0: ring vce1 uses VM inv eng 13 on hub 8
+[68558.015046] amdgpu 0000:2f:00.0: ring vce2 uses VM inv eng 14 on hub 8
+[68558.115597] amdgpu: HMM registered 16368MB device memory
+[68558.117023] amdgpu: Detected AMDGPU DF Counters. # of Counters = 8.
+[68558.117064] amdgpu: Detected AMDGPU 2 Perf Events.
+[68558.117432] amdgpu 0000:2f:00.0: Runtime PM not available
+[68558.119154] amdgpu 0000:2f:00.0: [drm] Registered 6 planes with drm panic
+[68558.119159] [drm] Initialized amdgpu 3.64.0 for 0000:2f:00.0 on minor 0
+[68558.122008] amdgpu 0000:2f:00.0: [drm] Cannot find any crtc or sizes
+Traceback (most recent call last):
+  File "<stdin>", line 108, in <module>
+  File "<stdin>", line 95, in cycle
+  File "<stdin>", line 50, in bank_change
+  File "<stdin>", line 39, in snapshot
+  File "<stdin>", line 35, in select
+  File "<stdin>", line 34, in set32
+  File "<stdin>", line 9, in guard
+RuntimeError: readback failed at c200: 00000000

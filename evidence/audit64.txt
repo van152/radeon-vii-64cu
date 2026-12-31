@@ -1,0 +1,18 @@
+suites 32 dispatches 288 waves 1179648 integer checks 75497472
+per FMA precision and per GEMM accumulation type: 25165824
+simd_census waves per SIMD per dispatch range 14 19
+SE 0 CU15 SIMD0-3 [1538, 1540, 1529, 1530]
+SE 1 CU15 SIMD0-3 [1543, 1532, 1523, 1538]
+SE 2 CU15 SIMD0-3 [1527, 1541, 1528, 1544]
+SE 3 CU15 SIMD0-3 [1530, 1542, 1538, 1543]
+fp_census waves per SIMD per dispatch range 15 17
+SE 0 CU15 SIMD0-3 [1536, 1536, 1536, 1536]
+SE 1 CU15 SIMD0-3 [1536, 1536, 1536, 1536]
+SE 2 CU15 SIMD0-3 [1535, 1536, 1536, 1537]
+SE 3 CU15 SIMD0-3 [1536, 1536, 1536, 1536]
+matrix_census waves per SIMD per dispatch range 13 18
+SE 0 CU15 SIMD0-3 [1540, 1527, 1525, 1539]
+SE 1 CU15 SIMD0-3 [1523, 1518, 1515, 1527]
+SE 2 CU15 SIMD0-3 [1544, 1521, 1527, 1545]
+SE 3 CU15 SIMD0-3 [1539, 1530, 1537, 1537]
+all checks passed

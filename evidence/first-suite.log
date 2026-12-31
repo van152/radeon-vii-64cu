@@ -1,0 +1,312 @@
+drm device=66af se=4 sa_per_se=1 cu_per_sa=16 active=64 bitmap=ffff,ffff,ffff,ffff ao=0fff,0fff,0fff,0fff KFD [256]
+temps [52000, 50000, 51000] GFX RAS ['ue: 0', 'ce: 0'] mono 68603.274399491
+BEGIN simd_census
+mono=68603.286387 stage=init trial=0
+Secondary CUID not available: AMDCUID support not enabled.
+mono=68603.306584 stage=enumerate trial=0
+gfx906 domain=0 bdf=2f00 HSA_CUs=64
+mono=68603.306595 stage=load-code trial=0
+loader=load-enter mono=68603.306652
+loader=load-ok mono=68603.306932
+loader=freeze-enter mono=68603.306937
+loader=freeze-ok mono=68603.320070
+loader=symbol-ok mono=68603.320076
+mono=68603.320078 stage=allocate trial=0
+mono=68603.321729 stage=create-queue trial=0
+mono=68603.326369 stage=queue-ready trial=0
+default_mask=ffffffffffffffff
+mono=68603.326377 stage=prepare trial=1
+mono=68603.326414 stage=submit trial=1
+mono=68603.326417 stage=wait trial=1
+mono=68603.326603 trial=1 completion=0
+mono=68603.326605 stage=verify trial=1
+round=1 se_masks=ffff,ffff,ffff,ffff unique=64 invalid_ids=0 integer_errors=0/262144
+SE0 items: 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096
+SE1 items: 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096
+SE2 items: 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096
+SE3 items: 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096
+simd trial=1 se=0 unit=0 waves: 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16
+simd trial=1 se=0 unit=1 waves: 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16
+simd trial=1 se=0 unit=2 waves: 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16
+simd trial=1 se=0 unit=3 waves: 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16
+simd trial=1 se=1 unit=0 waves: 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16
+simd trial=1 se=1 unit=1 waves: 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16
+simd trial=1 se=1 unit=2 waves: 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16
+simd trial=1 se=1 unit=3 waves: 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16
+simd trial=1 se=2 unit=0 waves: 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16
+simd trial=1 se=2 unit=1 waves: 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16
+simd trial=1 se=2 unit=2 waves: 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16
+simd trial=1 se=2 unit=3 waves: 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16
+simd trial=1 se=3 unit=0 waves: 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16
+simd trial=1 se=3 unit=1 waves: 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16
+simd trial=1 se=3 unit=2 waves: 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16
+simd trial=1 se=3 unit=3 waves: 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16
+mono=68603.333319 stage=prepare trial=2
+mono=68603.333353 stage=submit trial=2
+mono=68603.333356 stage=wait trial=2
+mono=68603.333652 trial=2 completion=0
+mono=68603.333654 stage=verify trial=2
+round=2 se_masks=ffff,ffff,ffff,ffff unique=64 invalid_ids=0 integer_errors=0/262144
+SE0 items: 4160 4160 4160 4160 4160 4160 4160 4160 4160 4096 4096 3968 3968 4032 3968 3968
+SE1 items: 4160 4160 4160 4160 4160 4096 4096 4096 4096 4096 4096 4032 4032 4096 3968 4032
+SE2 items: 4160 4160 4160 4160 4160 4160 4160 4160 4160 4160 4160 4032 3904 3968 3904 3968
+SE3 items: 4160 4160 4160 4160 4160 4160 4160 4160 4160 4096 4096 4032 3968 3968 3968 3968
+simd trial=2 se=0 unit=0 waves: 17 15 17 16 16 15 18 16 16 16 16 16 16 15 15 16
+simd trial=2 se=0 unit=1 waves: 17 16 17 15 18 16 16 15 18 16 16 16 15 16 16 15
+simd trial=2 se=0 unit=2 waves: 16 17 15 18 16 16 15 18 16 16 16 15 16 16 15 16
+simd trial=2 se=0 unit=3 waves: 15 17 16 16 15 18 16 16 15 16 16 15 15 16 16 15
+simd trial=2 se=1 unit=0 waves: 17 15 17 17 16 15 16 16 16 16 16 16 16 15 15 16
+simd trial=2 se=1 unit=1 waves: 17 16 17 15 17 17 16 16 16 16 16 16 15 16 16 15
+simd trial=2 se=1 unit=2 waves: 16 17 15 17 17 16 15 16 16 16 16 15 16 17 15 16
+simd trial=2 se=1 unit=3 waves: 15 17 16 16 15 16 17 16 16 16 16 16 16 16 16 16
+simd trial=2 se=2 unit=0 waves: 15 17 17 15 16 17 16 16 16 16 16 16 15 15 15 16
+simd trial=2 se=2 unit=1 waves: 17 15 16 17 16 16 16 17 16 17 16 15 15 16 15 15
+simd trial=2 se=2 unit=2 waves: 16 16 17 17 16 16 17 16 16 16 16 16 16 15 15 16
+simd trial=2 se=2 unit=3 waves: 17 17 15 16 17 16 16 16 17 16 17 16 15 16 16 15
+simd trial=2 se=3 unit=0 waves: 15 16 17 17 15 16 16 17 16 16 15 16 16 15 16 16
+simd trial=2 se=3 unit=1 waves: 16 18 15 16 17 17 16 16 16 17 16 15 16 16 15 15
+simd trial=2 se=3 unit=2 waves: 18 15 16 17 17 16 16 16 17 16 15 16 15 15 15 16
+simd trial=2 se=3 unit=3 waves: 16 16 17 15 16 16 17 16 16 15 18 16 15 16 16 15
+mono=68603.340336 stage=prepare trial=3
+mono=68603.340366 stage=submit trial=3
+mono=68603.340368 stage=wait trial=3
+mono=68603.340673 trial=3 completion=0
+mono=68603.340675 stage=verify trial=3
+round=3 se_masks=ffff,ffff,ffff,ffff unique=64 invalid_ids=0 integer_errors=0/262144
+SE0 items: 4160 4160 4160 3968 3968 4032 3904 3968 4096 4160 4160 4160 4160 4160 4160 4160
+SE1 items: 4032 4032 4032 4096 4096 4160 4160 4160 4160 4160 4096 4096 4096 4096 4096 3968
+SE2 items: 4160 4160 4160 4160 4160 4160 4032 3968 3968 3904 3968 4096 4160 4160 4160 4160
+SE3 items: 4160 4160 4160 3968 3968 3968 3968 3968 4096 4160 4160 4160 4160 4160 4160 4160
+simd trial=3 se=0 unit=0 waves: 17 17 15 15 16 16 15 15 16 17 16 16 16 17 15 16
+simd trial=3 se=0 unit=1 waves: 15 16 17 16 15 16 15 16 15 16 16 17 16 16 17 17
+simd trial=3 se=0 unit=2 waves: 16 17 17 15 15 16 16 15 16 16 17 16 16 17 17 15
+simd trial=3 se=0 unit=3 waves: 17 15 16 16 16 15 15 16 17 16 16 16 17 15 16 17
+simd trial=3 se=1 unit=0 waves: 16 16 15 15 16 16 18 15 16 16 18 14 16 16 16 16
+simd trial=3 se=1 unit=1 waves: 15 16 16 16 17 15 16 16 18 15 16 16 18 14 16 16
+simd trial=3 se=1 unit=2 waves: 16 16 16 17 15 16 16 18 15 16 16 18 14 16 16 15
+simd trial=3 se=1 unit=3 waves: 16 15 16 16 16 18 15 16 16 18 14 16 16 18 16 15
+simd trial=3 se=2 unit=0 waves: 17 17 16 15 17 17 15 16 16 16 15 15 17 17 16 15
+simd trial=3 se=2 unit=1 waves: 16 15 17 17 16 15 16 16 15 15 16 16 17 15 17 17
+simd trial=3 se=2 unit=2 waves: 15 17 17 16 15 17 16 15 15 16 16 16 15 17 17 16
+simd trial=3 se=2 unit=3 waves: 17 16 15 17 17 16 16 15 16 14 15 17 16 16 15 17
+simd trial=3 se=3 unit=0 waves: 17 17 16 15 16 16 14 15 16 17 17 15 17 17 16 15
+simd trial=3 se=3 unit=1 waves: 16 15 17 16 15 16 16 16 16 15 16 17 16 15 17 17
+simd trial=3 se=3 unit=2 waves: 15 17 17 15 16 15 16 15 15 16 17 16 15 17 17 16
+simd trial=3 se=3 unit=3 waves: 17 16 15 16 15 15 16 16 17 17 15 17 17 16 15 17
+mono=68603.347403 stage=destroy-queue trial=0
+mono=68603.350335 stage=free-resources trial=0
+mono=68603.351104 stage=shutdown trial=0
+mono=68603.355130 stage=finished trial=0
+drm device=66af se=4 sa_per_se=1 cu_per_sa=16 active=64 bitmap=ffff,ffff,ffff,ffff ao=0fff,0fff,0fff,0fff KFD [256]
+temps [51000, 50000, 51000] GFX RAS ['ue: 0', 'ce: 0'] mono 68603.393838723
+PASS simd_census
+BEGIN fp_census
+mono=68603.405742 stage=init trial=0
+Secondary CUID not available: AMDCUID support not enabled.
+mono=68603.421923 stage=enumerate trial=0
+gfx906 domain=0 bdf=2f00 HSA_CUs=64
+mono=68603.421931 stage=load-code trial=0
+loader=load-enter mono=68603.421980
+loader=load-ok mono=68603.422142
+loader=freeze-enter mono=68603.422146
+loader=freeze-ok mono=68603.431711
+loader=symbol-ok mono=68603.431716
+mono=68603.431718 stage=allocate trial=0
+mono=68603.434561 stage=create-queue trial=0
+mono=68603.437727 stage=queue-ready trial=0
+default_mask=ffffffffffffffff
+mono=68603.437734 stage=prepare trial=1
+mono=68603.437818 stage=submit trial=1
+mono=68603.437821 stage=wait trial=1
+mono=68603.438238 trial=1 completion=0
+mono=68603.438240 stage=verify trial=1
+round=1 se_masks=ffff,ffff,ffff,ffff unique=64 invalid_ids=0 integer_errors=0/262144
+SE0 items: 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096
+SE1 items: 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096
+SE2 items: 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096
+SE3 items: 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096
+simd trial=1 se=0 unit=0 waves: 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16
+simd trial=1 se=0 unit=1 waves: 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16
+simd trial=1 se=0 unit=2 waves: 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16
+simd trial=1 se=0 unit=3 waves: 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16
+simd trial=1 se=1 unit=0 waves: 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16
+simd trial=1 se=1 unit=1 waves: 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16
+simd trial=1 se=1 unit=2 waves: 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16
+simd trial=1 se=1 unit=3 waves: 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16
+simd trial=1 se=2 unit=0 waves: 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16
+simd trial=1 se=2 unit=1 waves: 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16
+simd trial=1 se=2 unit=2 waves: 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16
+simd trial=1 se=2 unit=3 waves: 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16
+simd trial=1 se=3 unit=0 waves: 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16
+simd trial=1 se=3 unit=1 waves: 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16
+simd trial=1 se=3 unit=2 waves: 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16
+simd trial=1 se=3 unit=3 waves: 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16
+fp trial=1 bits=32 errors=0/262144 fused_distinct=36277 witness=ffff,ffff,ffff,ffff
+fp trial=1 bits=16 errors=0/262144 fused_distinct=36149 witness=ffff,ffff,ffff,ffff
+mono=68603.453535 stage=prepare trial=2
+mono=68603.453592 stage=submit trial=2
+mono=68603.453594 stage=wait trial=2
+mono=68603.454104 trial=2 completion=0
+mono=68603.454106 stage=verify trial=2
+round=2 se_masks=ffff,ffff,ffff,ffff unique=64 invalid_ids=0 integer_errors=0/262144
+SE0 items: 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096
+SE1 items: 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096
+SE2 items: 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096
+SE3 items: 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096
+simd trial=2 se=0 unit=0 waves: 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16
+simd trial=2 se=0 unit=1 waves: 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16
+simd trial=2 se=0 unit=2 waves: 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16
+simd trial=2 se=0 unit=3 waves: 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16
+simd trial=2 se=1 unit=0 waves: 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16
+simd trial=2 se=1 unit=1 waves: 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16
+simd trial=2 se=1 unit=2 waves: 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16
+simd trial=2 se=1 unit=3 waves: 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16
+simd trial=2 se=2 unit=0 waves: 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16
+simd trial=2 se=2 unit=1 waves: 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16
+simd trial=2 se=2 unit=2 waves: 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16
+simd trial=2 se=2 unit=3 waves: 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16
+simd trial=2 se=3 unit=0 waves: 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16
+simd trial=2 se=3 unit=1 waves: 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16
+simd trial=2 se=3 unit=2 waves: 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16
+simd trial=2 se=3 unit=3 waves: 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16
+fp trial=2 bits=32 errors=0/262144 fused_distinct=36277 witness=ffff,ffff,ffff,ffff
+fp trial=2 bits=16 errors=0/262144 fused_distinct=36149 witness=ffff,ffff,ffff,ffff
+mono=68603.469337 stage=prepare trial=3
+mono=68603.469394 stage=submit trial=3
+mono=68603.469396 stage=wait trial=3
+mono=68603.469897 trial=3 completion=0
+mono=68603.469899 stage=verify trial=3
+round=3 se_masks=ffff,ffff,ffff,ffff unique=64 invalid_ids=0 integer_errors=0/262144
+SE0 items: 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096
+SE1 items: 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096
+SE2 items: 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096
+SE3 items: 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096
+simd trial=3 se=0 unit=0 waves: 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16
+simd trial=3 se=0 unit=1 waves: 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16
+simd trial=3 se=0 unit=2 waves: 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16
+simd trial=3 se=0 unit=3 waves: 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16
+simd trial=3 se=1 unit=0 waves: 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16
+simd trial=3 se=1 unit=1 waves: 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16
+simd trial=3 se=1 unit=2 waves: 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16
+simd trial=3 se=1 unit=3 waves: 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16
+simd trial=3 se=2 unit=0 waves: 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16
+simd trial=3 se=2 unit=1 waves: 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16
+simd trial=3 se=2 unit=2 waves: 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16
+simd trial=3 se=2 unit=3 waves: 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16
+simd trial=3 se=3 unit=0 waves: 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16
+simd trial=3 se=3 unit=1 waves: 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16
+simd trial=3 se=3 unit=2 waves: 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16
+simd trial=3 se=3 unit=3 waves: 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16
+fp trial=3 bits=32 errors=0/262144 fused_distinct=36277 witness=ffff,ffff,ffff,ffff
+fp trial=3 bits=16 errors=0/262144 fused_distinct=36149 witness=ffff,ffff,ffff,ffff
+mono=68603.485074 stage=destroy-queue trial=0
+mono=68603.487923 stage=free-resources trial=0
+mono=68603.489221 stage=shutdown trial=0
+mono=68603.493403 stage=finished trial=0
+drm device=66af se=4 sa_per_se=1 cu_per_sa=16 active=64 bitmap=ffff,ffff,ffff,ffff ao=0fff,0fff,0fff,0fff KFD [256]
+temps [51000, 50000, 51000] GFX RAS ['ue: 0', 'ce: 0'] mono 68603.513443995
+PASS fp_census
+BEGIN matrix_census
+mono=68603.525582 stage=init trial=0
+Secondary CUID not available: AMDCUID support not enabled.
+mono=68603.541920 stage=enumerate trial=0
+gfx906 domain=0 bdf=2f00 HSA_CUs=64
+mono=68603.541928 stage=load-code trial=0
+loader=load-enter mono=68603.541988
+loader=load-ok mono=68603.542158
+loader=freeze-enter mono=68603.542162
+loader=freeze-ok mono=68603.545987
+loader=symbol-ok mono=68603.545993
+mono=68603.545994 stage=allocate trial=0
+matrix side=256 copies=4 inputs=fp16 distinct=58747 max_delta_q14=1789
+mono=68603.687278 stage=create-queue trial=0
+mono=68603.692871 stage=queue-ready trial=0
+default_mask=ffffffffffffffff
+mono=68603.692878 stage=prepare trial=1
+mono=68603.693018 stage=submit trial=1
+mono=68603.693020 stage=wait trial=1
+mono=68603.694257 trial=1 completion=0
+mono=68603.694260 stage=verify trial=1
+round=1 se_masks=ffff,ffff,ffff,ffff unique=64 invalid_ids=0 integer_errors=0/262144
+SE0 items: 3968 4032 4032 3968 3904 3776 4224 4224 4224 4224 4224 4224 4224 4224 4032 4032
+SE1 items: 4096 4096 4096 4096 4096 4096 4096 4096 4032 4032 4032 4160 4160 4160 4096 4096
+SE2 items: 4160 4096 4160 4160 4160 4160 4096 4096 3904 3904 3904 4096 4160 4160 4160 4160
+SE3 items: 4096 4096 4096 4096 4096 4096 4032 4032 4032 4160 4160 4160 4160 4160 3968 4096
+simd trial=1 se=0 unit=0 waves: 15 16 16 16 14 16 16 17 16 17 16 17 16 17 15 16
+simd trial=1 se=0 unit=1 waves: 16 16 15 16 16 15 16 17 16 17 16 17 16 17 15 16
+simd trial=1 se=0 unit=2 waves: 15 15 16 16 16 13 17 16 17 16 17 16 17 16 16 16
+simd trial=1 se=0 unit=3 waves: 16 16 16 14 15 15 17 16 17 16 17 16 17 16 17 15
+simd trial=1 se=1 unit=0 waves: 17 16 16 15 17 16 16 16 16 15 16 16 17 15 17 15
+simd trial=1 se=1 unit=1 waves: 16 15 17 16 16 15 16 17 16 16 16 15 17 16 16 16
+simd trial=1 se=1 unit=2 waves: 15 17 16 16 15 17 16 15 16 16 16 17 16 17 16 16
+simd trial=1 se=1 unit=3 waves: 16 16 15 17 16 16 16 16 15 16 15 17 15 17 15 17
+simd trial=1 se=2 unit=0 waves: 17 16 15 17 16 17 16 15 16 15 15 15 16 16 17 16
+simd trial=1 se=2 unit=1 waves: 16 17 15 17 15 17 17 16 15 15 16 17 17 16 16 16
+simd trial=1 se=2 unit=2 waves: 15 16 17 15 17 16 16 16 15 16 16 16 15 16 16 17
+simd trial=1 se=2 unit=3 waves: 17 15 18 16 17 15 15 17 15 15 14 16 17 17 16 16
+simd trial=1 se=3 unit=0 waves: 15 16 16 17 15 16 16 16 16 15 17 16 17 15 16 17
+simd trial=1 se=3 unit=1 waves: 16 17 15 16 16 17 16 14 17 16 17 15 17 17 15 16
+simd trial=1 se=3 unit=2 waves: 17 15 16 16 16 15 14 17 15 17 15 17 16 16 15 16
+simd trial=1 se=3 unit=3 waves: 16 16 17 15 17 16 17 16 15 17 16 17 15 17 16 15
+gemm trial=1 cells=262144 errors16=0 errors32=0 replica_errors=0 witness=ffff,ffff,ffff,ffff spread=0,53376,12160,0
+mono=68603.701755 stage=prepare trial=2
+mono=68603.701818 stage=submit trial=2
+mono=68603.701821 stage=wait trial=2
+mono=68603.703118 trial=2 completion=0
+mono=68603.703120 stage=verify trial=2
+round=2 se_masks=ffff,ffff,ffff,ffff unique=64 invalid_ids=0 integer_errors=0/262144
+SE0 items: 4160 4160 4160 4160 4160 4160 3904 4096 4096 4096 4096 3840 4096 4032 4160 4160
+SE1 items: 4160 4160 4032 4160 4160 4160 4096 4160 4160 4096 3776 4096 4096 4096 3968 4160
+SE2 items: 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096
+SE3 items: 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096
+simd trial=2 se=0 unit=0 waves: 16 17 14 18 16 17 15 16 16 17 16 15 17 16 16 17
+simd trial=2 se=0 unit=1 waves: 14 18 16 17 14 18 15 16 16 15 16 15 15 16 16 17
+simd trial=2 se=0 unit=2 waves: 18 16 17 14 18 16 15 16 15 16 16 14 16 16 16 15
+simd trial=2 se=0 unit=3 waves: 17 14 18 16 17 14 16 16 17 16 16 16 16 15 17 16
+simd trial=2 se=1 unit=0 waves: 17 15 16 17 16 15 16 17 16 17 15 17 16 16 15 17
+simd trial=2 se=1 unit=1 waves: 16 17 16 15 17 17 16 16 15 16 14 15 16 16 16 15
+simd trial=2 se=1 unit=2 waves: 17 17 15 17 17 17 15 16 17 16 15 16 16 16 15 16
+simd trial=2 se=1 unit=3 waves: 15 16 16 16 15 16 17 16 17 15 15 16 16 16 16 17
+simd trial=2 se=2 unit=0 waves: 16 16 16 16 16 17 15 17 16 16 15 17 16 16 16 16
+simd trial=2 se=2 unit=1 waves: 16 16 16 16 15 16 16 16 15 17 16 16 15 16 16 16
+simd trial=2 se=2 unit=2 waves: 16 16 16 15 16 16 16 15 17 16 16 15 17 16 15 16
+simd trial=2 se=2 unit=3 waves: 16 16 16 17 17 15 17 16 16 15 17 16 16 16 17 16
+simd trial=2 se=3 unit=0 waves: 16 16 16 16 16 16 16 16 16 16 16 16 17 15 16 16
+simd trial=2 se=3 unit=1 waves: 16 16 16 16 16 16 16 16 16 16 16 15 16 16 16 16
+simd trial=2 se=3 unit=2 waves: 16 16 16 16 16 16 16 16 16 16 16 16 16 17 16 16
+simd trial=2 se=3 unit=3 waves: 16 16 16 16 16 16 16 16 16 16 16 17 15 16 16 16
+gemm trial=2 cells=262144 errors16=0 errors32=0 replica_errors=0 witness=ffff,ffff,ffff,ffff spread=32768,21504,11264,0
+mono=68603.710591 stage=prepare trial=3
+mono=68603.710665 stage=submit trial=3
+mono=68603.710669 stage=wait trial=3
+mono=68603.711973 trial=3 completion=0
+mono=68603.711975 stage=verify trial=3
+round=3 se_masks=ffff,ffff,ffff,ffff unique=64 invalid_ids=0 integer_errors=0/262144
+SE0 items: 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096
+SE1 items: 4160 4096 4160 4032 4032 3904 4032 4032 4096 4160 4160 4160 4160 4032 4160 4160
+SE2 items: 4096 4096 4032 4032 4096 4096 4160 4160 4160 4160 4160 4160 4160 4096 3840 4032
+SE3 items: 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096 4096
+simd trial=3 se=0 unit=0 waves: 16 16 16 16 16 16 16 17 16 15 16 16 16 16 16 16
+simd trial=3 se=0 unit=1 waves: 16 16 16 15 16 16 16 15 16 17 16 16 16 16 16 16
+simd trial=3 se=0 unit=2 waves: 16 16 16 16 16 16 16 16 17 16 16 16 16 16 16 16
+simd trial=3 se=0 unit=3 waves: 16 16 16 17 16 16 16 16 15 16 16 16 16 16 16 16
+simd trial=3 se=1 unit=0 waves: 17 16 17 16 15 15 16 15 16 15 17 17 16 16 16 15
+simd trial=3 se=1 unit=1 waves: 16 16 16 15 16 15 15 16 17 17 16 15 17 15 18 16
+simd trial=3 se=1 unit=2 waves: 16 16 16 16 16 15 16 16 16 16 15 17 17 16 16 16
+simd trial=3 se=1 unit=3 waves: 16 16 16 16 16 16 16 16 15 17 17 16 15 16 15 18
+simd trial=3 se=2 unit=0 waves: 16 15 16 16 15 16 16 17 15 17 16 17 15 16 16 16
+simd trial=3 se=2 unit=1 waves: 16 17 16 16 16 17 15 17 16 17 15 17 16 17 14 15
+simd trial=3 se=2 unit=2 waves: 17 16 15 15 16 15 17 16 17 15 17 16 17 15 14 16
+simd trial=3 se=2 unit=3 waves: 15 16 16 16 17 16 17 15 17 16 17 15 17 16 16 16
+simd trial=3 se=3 unit=0 waves: 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16
+simd trial=3 se=3 unit=1 waves: 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16
+simd trial=3 se=3 unit=2 waves: 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16
+simd trial=3 se=3 unit=3 waves: 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16
+gemm trial=3 cells=262144 errors16=0 errors32=0 replica_errors=0 witness=ffff,ffff,ffff,ffff spread=32768,19840,12928,0
+mono=68603.719469 stage=destroy-queue trial=0
+mono=68603.725746 stage=free-resources trial=0
+mono=68603.727138 stage=shutdown trial=0
+mono=68603.731607 stage=finished trial=0
+drm device=66af se=4 sa_per_se=1 cu_per_sa=16 active=64 bitmap=ffff,ffff,ffff,ffff ao=0fff,0fff,0fff,0fff KFD [256]
+temps [51000, 50000, 51000] GFX RAS ['ue: 0', 'ce: 0'] mono 68603.783072604
+PASS matrix_census

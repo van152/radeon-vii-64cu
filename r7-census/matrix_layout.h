@@ -1,0 +1,6 @@
+#ifndef R7_MATRIX_LAYOUT_H
+#define R7_MATRIX_LAYOUT_H
+/* One 32-bit word per FP16 input. Each output records CU, INT, FP16, FP32. */
+enum { SIDE=256, AREA=SIDE*SIDE, COPIES=4, MATRIX_WORDS=4,
+       INPUT_BASE=MATRIX_WORDS*AREA*COPIES, MATRIX_INPUTS=2*AREA };
+#endif

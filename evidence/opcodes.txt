@@ -1,0 +1,13 @@
+simd_census 8f2ecbf3f45ab82e06be421c08686d53b4d5d3fc9599c2a691651ef921e9124e
+  0028 s_getreg_b32 s7, hwreg(HW_REG_HW_ID, 4, 11)
+  01d0 s_endpgm
+fp_census ce3b172dc9f4530aa30c338e72fdf36dd363c1a78ee01cc90c8dc4ec85cf88d5
+  0050 s_getreg_b32 s7, hwreg(HW_REG_HW_ID, 4, 11)
+  0240 v_fma_f16 v0, v7, v0, v3
+  0248 v_fmac_f32_e32 v2, v6, v9
+  0260 s_endpgm
+matrix_census 154e29f9839f79331fc577cf43168fc9a2b1243576fb94320c9443bf65716cf4
+  005c s_getreg_b32 s4, hwreg(HW_REG_HW_ID, 4, 11)
+  00a8 v_fma_f16 v0, v8, v10, v0
+  00b0 v_fma_mix_f32 v3, v8, v10, v3 op_sel_hi:[1,1,0]
+  0278 s_endpgm
